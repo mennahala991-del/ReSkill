@@ -1,0 +1,17 @@
+# Database configuration
+/db.php
+/.env
+/config.php
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary and log files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
